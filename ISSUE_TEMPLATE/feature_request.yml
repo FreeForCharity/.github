@@ -1,0 +1,35 @@
+name: Feature request
+description: Suggest a feature or improvement
+labels: ['enhancement']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion! Feature requests are most useful when tied to a concrete charity need.
+  - type: input
+    id: affected
+    attributes:
+      label: Affected repository
+      description: e.g. `FFC-EX-clarasbridge.org`, `FFC-Cloudflare-Automation`
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Which charity benefits, and how?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: What would the change look like?
+    validations:
+      required: false
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false

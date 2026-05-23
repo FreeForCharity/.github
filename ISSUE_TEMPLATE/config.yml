@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Free For Charity website
+    url: https://freeforcharity.org
+    about: Learn about FFC, see donated sites, or apply for a free website
+  - name: Email the maintainers
+    url: mailto:clarkemoyer@freeforcharity.org
+    about: For private inquiries or charity onboarding
+  - name: Report a security vulnerability
+    url: https://github.com/FreeForCharity/.github/security/advisories/new
+    about: Use Private Vulnerability Reporting instead of a public issue
